@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080c16">
+  <meta name="description" content="Un Noël, un amour, une promesse. Une histoire de Matadi jusqu'à la Russie.">
+  <title>À toi, ma vie — Évie</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas class="world" id="world" aria-hidden="true"></canvas>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <button class="wordmark" type="button" data-go="0" aria-label="Revenir au début">
+      <span class="wordmark-seal" aria-hidden="true">É</span>
+      <span>Pour Évie</span>
+    </button>
+
+    <nav class="chapter-nav" aria-label="Les cinq séquences et les souvenirs">
+      <button class="chapter-link is-current" type="button" data-go="0" aria-label="Séquence 1 : À toi, ma vie" aria-current="step"><span>01</span></button>
+      <span class="nav-thread" aria-hidden="true"></span>
+      <button class="chapter-link" type="button" data-go="1" aria-label="Séquence 2 : Tu es mon monde"><span>02</span></button>
+      <span class="nav-thread" aria-hidden="true"></span>
+      <button class="chapter-link" type="button" data-go="2" aria-label="Séquence 3 : Tu n'as pas à être forte tout le temps"><span>03</span></button>
+      <span class="nav-thread" aria-hidden="true"></span>
+      <button class="chapter-link" type="button" data-go="3" aria-label="Séquence 4 : De Matadi à la Russie, nos rêves continuent"><span>04</span></button>
+      <span class="nav-thread" aria-hidden="true"></span>
+      <button class="chapter-link" type="button" data-go="4" aria-label="Séquence 5 : Si tu doutes un jour, reviens ici"><span>05</span></button>
+      <button class="chapter-link gallery-link" type="button" data-gallery-open aria-label="Ouvrir les photos et vidéos">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3.5" y="4.5" width="17" height="15" rx="1"></rect>
+          <circle cx="9" cy="10" r="1.5"></circle>
+          <path d="m5 17 4.5-4 3 2.5 2.5-2 4 3.5"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <div class="music">
+      <button class="music-toggle" type="button" aria-label="Lancer la musique" aria-pressed="false">
+        <svg class="music-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path class="music-note" d="M9 18V5l12-2v13"></path>
+          <circle class="music-dot" cx="6" cy="18" r="3"></circle>
+          <circle class="music-dot" cx="18" cy="16" r="3"></circle>
+        </svg>
+        <span class="music-label">Notre musique</span>
+      </button>
+      <audio id="love-song" src="images/amour.mp3" loop preload="none"></audio>
+      <span class="music-feedback" id="music-status" role="status" aria-live="polite"></span>
+    </div>
+  </header>
+
+  <main class="story" id="debut">
+    <article class="chapter is-active" data-chapter="0" aria-labelledby="chapter-title-1">
+      <div class="chapter-scroll">
+        <div class="chapter-copy">
+          <h1 id="chapter-title-1" tabindex="-1">À toi, ma vie</h1>
+          <div class="prose">
+            <p>Évie Gabriella Shulungu...</p>
+            <p>Joyeux Noël, mon petit bébé.</p>
+            <p>Cette année, j'aurais tellement voulu que Noël nous trouve encore ensemble. Après quatre années à partager cette période, voilà que je dois t'imaginer loin de moi, en Russie, pendant que je suis ici à Matadi.</p>
+            <p>Je ne savais pas qu'une personne pouvait autant manquer dans les choses les plus simples : dans un sourire, un regard, une étreinte, une soirée ordinaire...</p>
+            <p>Si je pouvais choisir un seul cadeau pour ce Noël, ce ne serait ni un objet ni quelque chose de précieux. Ce serait simplement de te retrouver, de te serrer contre moi et de ne plus avoir à compter les kilomètres.</p>
+            <p>Alors, puisque mes bras ne peuvent pas t'atteindre aujourd'hui, j'ai voulu créer cet endroit rien que pour toi.</p>
+            <p>Pour que tu puisses sentir, à travers chaque image et chaque mot, que tu n'es jamais loin de mon cœur.</p>
+            <p>Tu me manques énormément, ma vie.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" data-chapter="1" aria-labelledby="chapter-title-2">
+      <div class="chapter-scroll">
+        <div class="chapter-copy">
+          <h2 id="chapter-title-2" tabindex="-1">Tu es mon monde</h2>
+          <div class="prose">
+            <p>Mon bébé, parfois je me demande si tu réalises réellement la place que tu occupes dans ma vie.</p>
+            <p>Tu es ma vie, mon univers, mon monde, ma petite boule de bonheur. Tu es ce bijou que je veux protéger et cette femme avec laquelle j'imagine encore tous mes lendemains.</p>
+            <p>Je sais que je n'ai pas encore les moyens de t'offrir tout ce que j'aimerais. Mais je travaille pour réussir, et je rêve du jour où je pourrai te couvrir de cadeaux, te faire découvrir de beaux endroits et te donner toutes ces petites attentions que tu mérites.</p>
+            <p>Je sais que tu n'es pas matérialiste. Mais moi, j'ai envie de voir tes yeux briller, d'être à l'origine de tes sourires et de te donner le bonheur que je peux t'offrir.</p>
+            <p>Et si je devais choisir le plus beau cadeau que la vie m'ait donné, je n'aurais même pas besoin de réfléchir : ce serait toi.</p>
+            <p>Ma future épouse, la future maman de mes enfants... je veux que tu saches que mon plus beau projet, c'est nous.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" data-chapter="2" aria-labelledby="chapter-title-3">
+      <div class="chapter-scroll">
+        <div class="chapter-copy">
+          <h2 id="chapter-title-3" tabindex="-1">Tu n'as pas à être forte tout le temps</h2>
+          <div class="prose">
+            <p>Ma vie, je connais ta force. Tu es l'aînée de ta famille, tu portes des responsabilités et malgré les difficultés, tu continues d'avancer.</p>
+            <p>Je n'ai jamais rencontré une femme aussi courageuse que toi. Mais j'aimerais tellement que tu saches que tu as aussi le droit de poser tes armes et de te reposer.</p>
+            <p>Tu n'as pas besoin de sourire quand tu as mal. Tu n'as pas besoin de prétendre que tout va bien avec moi.</p>
+            <p>Tes problèmes de santé ne m'effraient pas. Tes maladies ne me feront jamais t'aimer moins. Tes douleurs ne seront jamais un poids que je regretterai de partager avec toi.</p>
+            <p>Tes combats sont les miens, tes douleurs me touchent profondément. Je ne peux pas te promettre de tout guérir, mais je peux te promettre de ne pas détourner le regard lorsque tu souffres.</p>
+            <p>Que ce soit quelques jours difficiles ou un chemin beaucoup plus long, je serai là.</p>
+            <p>Même à distance, je continuerai de te soutenir, de te protéger et de prendre soin de notre amour.</p>
+            <p>Mon petit bébé, tu mérites aussi quelqu'un auprès duquel tu peux simplement être fatiguée, sans avoir peur de ne plus être aimée.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter chapter-with-gallery" data-chapter="3" aria-labelledby="chapter-title-4">
+      <div class="chapter-scroll">
+        <div class="chapter-copy">
+          <h2 id="chapter-title-4" tabindex="-1">De Matadi à la Russie, nos rêves continuent</h2>
+          <button class="gallery-jump" type="button" data-gallery-open>Voir les souvenirs</button>
+          <div class="prose">
+            <p>Je sais pourquoi tu es partie, mon amour. Tu es partie pour étudier, construire ton avenir et donner vie à tes ambitions.</p>
+            <p>Je veux te voir réussir. Je veux voir Ardi Zhetu devenir une réalité. Je veux voir tes efforts récompensés et tes rêves prendre forme.</p>
+            <p>Je serai fier de toi à chaque étape, même lorsque je ne pourrai pas être physiquement à tes côtés.</p>
+            <p>De mon côté, je me bats également pour réussir, parce que je veux retrouver ma femme, construire notre avenir et ne plus laisser la distance décider de nos retrouvailles.</p>
+            <p>Et tu sais, mon bébé, il y a encore ton écharpe de Miss Gaby... Je l'ai lavée, mais ton odeur est toujours là. Parfois, je la retrouve et j'ai cette étrange impression de t'avoir près de moi, avant de me rappeler que tu es loin.</p>
+            <p>J'aimerais tellement ne plus avoir besoin de chercher ton parfum dans tes affaires, mais simplement pouvoir te serrer dans mes bras.</p>
+            <p>Ces dix photographies que tu vas découvrir sont des morceaux précieux de notre histoire. Mais je ne veux pas que nous vivions uniquement de souvenirs. Je veux encore des milliers de moments avec toi, des voyages, des rires, des projets et des Noëls ensemble.</p>
+            <p>Continue de poursuivre tes rêves, ma vie. Je crois en toi. Et je crois en nous.</p>
+          </div>
+        </div>
+
+        <section class="gallery" aria-label="Galerie de souvenirs en images et vidéos">
+          <div class="gallery-heading">
+            <h3 tabindex="-1">Nos souvenirs</h3>
+            <span class="gallery-count" aria-live="polite"><span class="current-photo">01</span><span aria-hidden="true"> / </span>16</span>
+          </div>
+          <div class="carousel">
+            <div class="carousel-stage" role="group" aria-roledescription="carrousel" aria-label="Souvenirs photographiques et vidéos">
+              <div class="carousel-slides"></div>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-button" type="button" data-direction="-1" aria-label="Média précédent">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"></path></svg>
+              </button>
+              <div class="carousel-pagination" aria-label="Choisir un souvenir"></div>
+              <button class="carousel-button" type="button" data-direction="1" aria-label="Média suivant">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7"></path></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <article class="chapter" data-chapter="4" aria-labelledby="chapter-title-5">
+      <div class="chapter-scroll">
+        <div class="chapter-copy">
+          <h2 id="chapter-title-5" tabindex="-1">Si tu doutes un jour, reviens ici</h2>
+          <div class="prose">
+            <p>Évie Gabriella Shulungu...</p>
+            <p>Je ne sais pas comment sera notre chemin, ni combien de temps il nous faudra encore pour nous retrouver. Mais je sais une chose : je ne veux pas être un amour qui ne reste présent que lorsque tout va bien.</p>
+            <p>Je veux être celui qui te choisit dans les jours heureux comme dans les jours difficiles.</p>
+            <p>Je veux construire avec toi, prendre soin de toi, rire avec toi, vieillir à tes côtés et voir notre famille grandir.</p>
+            <p>Ce soir, je n'ai peut-être pas un cadeau matériel à déposer entre tes mains. Mais j'espère que cette petite création te fera ressentir quelque chose que je ne pourrai jamais emballer dans un papier cadeau : tout l'amour que j'ai pour toi.</p>
+            <p>Prends soin de toi, mon petit bébé. Ta santé, ta réussite et ton bonheur comptent énormément pour moi.</p>
+            <p>Et lorsque la solitude te fera douter, lorsque tu auras besoin de sentir que je suis toujours là, ouvre cette page. Regarde nos souvenirs et souviens-toi que quelque part à Matadi, ton homme pense à toi et se bat pour pouvoir te retrouver.</p>
+            <p>Joyeux Noël, ma vie. Joyeux Noël, mon univers. Joyeux Noël, ma petite boule de bonheur.</p>
+            <p>Je t'aime, Évie.</p>
+            <p>Et j'ai hâte de vivre tous les prochains Noëls avec toi, cette fois sans aucun écran entre nous.</p>
+            <p>À toi, aujourd'hui et pour tous nos lendemains.</p>
+            <p class="signature">Ton homme.</p>
+          </div>
+          <button class="return-link" type="button" data-go="0">Revenir au début</button>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="story-controls">
+    <button class="chapter-control previous" type="button" aria-label="Séquence précédente" data-step="-1">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"></path></svg>
+      <span>Précédent</span>
+    </button>
+    <div class="chapter-indicator" aria-live="polite"><span class="current-number">01</span><span class="indicator-slash">/</span><span>05</span></div>
+    <button class="chapter-control next" type="button" aria-label="Séquence suivante" data-step="1">
+      <span>Continuer</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7"></path></svg>
+    </button>
+  </footer>
+</body>
+</html>
